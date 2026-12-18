@@ -6,6 +6,8 @@
 Covers the whole Home Assistant frontend with an animated "Restarting" screen while Home Assistant
 restarts, and removes it once Core is fully `RUNNING` again. No more staring at a broken dashboard.
 
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Starf0x&repository=ha-restart-overlay&category=plugin)
+
 ![Landscape preview](https://raw.githubusercontent.com/Starf0x/ha-restart-overlay/main/docs/preview-landscape.png)
 
 <img src="https://raw.githubusercontent.com/Starf0x/ha-restart-overlay/main/docs/preview-portrait.png" alt="Portrait preview" width="220">
@@ -21,6 +23,11 @@ restarts, and removes it once Core is fully `RUNNING` again. No more staring at 
 ## Install
 
 ### HACS / Marketplace (recommended)
+
+One click: [![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Starf0x&repository=ha-restart-overlay&category=plugin)
+
+Or by hand:
+
 
 1. HACS (or the Marketplace in Home Assistant 2026.11+) → ⋮ → **Custom repositories** → add this repository's URL, category **Dashboard**.
 2. Install **HA Restart Overlay**. HACS registers it as a dashboard resource
