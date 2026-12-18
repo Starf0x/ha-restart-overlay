@@ -1,0 +1,5 @@
+{
+  "name": "HA Restart Overlay",
+  "render_readme": true,
+  "filename": "ha-restart-overlay.js"
+}
