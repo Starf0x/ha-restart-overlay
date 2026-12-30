@@ -1,0 +1,13 @@
+{
+  "domain": "ha_restart_overlay",
+  "name": "HA Restart Overlay",
+  "codeowners": ["@Starf0x"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http"],
+  "documentation": "https://github.com/Starf0x/ha-restart-overlay",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Starf0x/ha-restart-overlay/issues",
+  "single_config_entry": true,
+  "version": "0.0.71"
+}

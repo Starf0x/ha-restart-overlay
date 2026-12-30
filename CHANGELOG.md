@@ -1,5 +1,6 @@
 # Changelog
 
+- 0.0.71: now an integration instead of a dashboard resource, so the overlay loads on every page. Fixes clean installs, where the default Home page and Settings never loaded it. Script moved from `dist/` to `custom_components/ha_restart_overlay/frontend/`. `dist/` stays as an identical copy until the Marketplace lists this as an integration, so the old listing keeps installing.
 - 0.0.68: GIFs moved next to the script (`dist/`) so HACS/Marketplace installs ship them; `image/` subfolder still read for older installs. README with previews, ready for the HACS default list.
 - 0.0.65: tapping/clicking the centre dot of the ring (or the built-in animation's logo) dismisses the overlay until HA is back; the next outage shows it again.
 - 0.0.62: landscape GIF widened to 2560x1080 (21:9) and shown with `cover`, so ultrawide (34") screens are

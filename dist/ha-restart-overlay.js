@@ -3,12 +3,13 @@
  * Covers the whole Home Assistant frontend with an image while the connection
  * to HA is down (restart) and removes it once HA is fully running again.
  *
- * Loaded via `frontend: extra_module_url:` in configuration.yaml.
+ * Loaded on every page by the ha_restart_overlay integration.
  * Optional: append `?image=/local/your-image.gif` to the module URL to set the image.
  * If the image can't be preloaded, a built-in animation is shown instead.
- * Version 0.0.68 — 2026-12-18
+ * Version 0.0.71 — 2026-12-30
  */
 (() => {
+  if (window.haRestartOverlay) return; // already loaded, e.g. by an older manual install
   // Image order: ?image= on the module URL (used for every screen shape), then the GIFs bundled
   // next to this script (portrait for phones, landscape for wide screens), then
   // /local/ha-restart-overlay.gif. If none loads, the built-in animation is used.
@@ -25,7 +26,7 @@
   const SHOW_DELAY_MS = 1500; // ignore blips / app resume from background
   const POLL_MS = 2000; // how often to check "is HA running yet" after reconnect
   const OVERLAY_ID = "ha-restart-overlay";
-  const VERSION = "0.0.68";
+  const VERSION = "0.0.71";
 
   const images = {}; // shape -> blob URL once preloaded; none = use built-in animation
   let connected = true; // websocket connected

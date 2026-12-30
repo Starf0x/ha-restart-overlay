@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Shows a full-screen animation while Home Assistant restarts. Leave the image empty to use the included animation.",
+        "data": { "image": "Own image (optional)" },
+        "data_description": { "image": "For example /local/my-image.png" }
+      }
+    }
+  }
+}
